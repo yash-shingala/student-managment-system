@@ -4,3 +4,4 @@ for registration
 - password
 - phone number
 - email
+- location
