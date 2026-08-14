@@ -3,4 +3,4 @@ for login
 - username
 - password
 - captcha
-- forgot password
+- forgot passwords
